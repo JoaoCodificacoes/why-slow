@@ -1,0 +1,47 @@
+{
+  "name": "why-slow",
+  "version": "0.1.0",
+  "description": "Zero-dependency counterfactual LCP profiler, source-mapped flame chart, and pprof/Pyroscope exporter over raw Chrome DevTools Protocol",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "why-slow": "./bin/why-slow.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./analysis": "./src/analysis.mjs",
+    "./pprof": "./src/pprof.mjs",
+    "./pyroscope": "./src/pyroscope.mjs",
+    "./diff": "./src/diff.mjs",
+    "./report": "./src/report.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:unit": "node --test test/analysis.test.mjs test/pprof.test.mjs test/diff.test.mjs"
+  },
+  "keywords": [
+    "performance",
+    "lcp",
+    "cdp",
+    "chrome-devtools-protocol",
+    "flamegraph",
+    "pprof",
+    "pyroscope",
+    "profiler",
+    "web-vitals"
+  ],
+  "author": "JoaoCodificacoes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoaoCodificacoes/why-slow.git"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+why-slow-out/
+artifact/
+*.cpuprofile
+*.pb.gz
+.DS_Store
